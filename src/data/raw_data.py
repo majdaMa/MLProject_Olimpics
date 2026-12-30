@@ -16,13 +16,13 @@ olympics_metadata = pd.read_csv("https://raw.githubusercontent.com/ismayc/olympi
 
 if os.path.exists("olympics_metadata.csv"):
     os.remove("olympics_metadata.csv")
-olympics.to_csv("olympics_metadata.csv", index=False)
+olympics_metadata.to_csv("olympics_metadata.csv", index=False)
 
 olympics_medals = pd.read_csv("https://raw.githubusercontent.com/ismayc/olympic-moderndive-data/main/data/medal_table_summary.csv")
 
 if os.path.exists("olympics_medals.csv"):
     os.remove("olympics_medals.csv")
-olympics.to_csv("olympics_medals.csv", index=False)
+olympics_medals.to_csv("olympics_medals.csv", index=False)
 
 headers = {
     "User-Agent": "Our World In Data data fetch/1.0"
