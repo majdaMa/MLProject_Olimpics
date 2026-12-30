@@ -3,9 +3,13 @@ Authors: Magdalena Majda, Franciszek Mocek
 
 ### Sources:
 Structure: https://mljourney.com/machine-learning-project-structure-best-practices/
+Datasets: 
+olympic data: https://github.com/ismayc/olympic-moderndive-data/blob/main/README.md
+economic data: 
 
 
 Notatka
+
 zaaktualizowałem requirements możliwe że jest tam aktualnie za dużo bibliotek
 by pobrać
 

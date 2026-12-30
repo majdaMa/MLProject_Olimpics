@@ -78,18 +78,18 @@ grouped = olympics.groupby(['NOC', 'Year', 'Season']).agg(
 ).reset_index()
 
 grouped = grouped.merge(
-    olympics_metadata[['year', 'nocs']],
-    left_on=['Year'],
-    right_on=['year'],
+    olympics_metadata[['year', 'season', 'nocs']],
+    left_on=['Year', 'Season'],
+    right_on=['year', 'season'],
     how='left'
-).drop(columns=['year'])
+).drop(columns=['year', 'season'])
 
 grouped = grouped.merge(
-    olympics_medals[['year', 'noc', 'bronze', 'silver', 'gold','total']],
-    left_on=['Year', 'NOC'],
-    right_on=['year', 'noc'],
+    olympics_medals[['year', 'noc', 'season','bronze', 'silver', 'gold','total']],
+    left_on=['Year', 'NOC', 'Season'],
+    right_on=['year', 'noc', 'season'],
     how='left',
-).drop(columns=['year', 'noc'])
+).drop(columns=['year', 'noc', 'season'])
 
 if os.path.exists("olympic_grouped.csv"):
     os.remove("olympic_grouped.csv")
