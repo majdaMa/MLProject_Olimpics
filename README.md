@@ -17,3 +17,5 @@ python -m pip install -r requirements.txt
 
 /src/data/data_split.py rys funkcji agregującej dane a potem robiącej split tak by nie mieć data leakage
 
+/src/data/datagrouper.py rys przygotowywania danych
+
